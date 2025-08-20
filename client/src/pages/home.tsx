@@ -2,8 +2,8 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Plus, Search, ShoppingCart } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { AddItemModal } from "@/components/add-item-modal";
-import { CategoryCard } from "@/components/category-card";
+import { AddItemModal } from "../components/add-item-modal";
+import { CategoryCard } from "../components/category-card";
 import { type GroceryItem } from "@shared/schema";
 
 export default function Home() {

@@ -1,6 +1,6 @@
 import { Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { GroceryItem } from "@/components/grocery-item";
+import { GroceryItem } from "./grocery-item";
 import { type GroceryItem as GroceryItemType } from "@shared/schema";
 
 interface CategoryCardProps {
